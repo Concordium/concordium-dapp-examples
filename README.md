@@ -45,3 +45,5 @@ The following examples are available.
 - [eSealing](./eSealing/) demonstrates an example of how to integrate with smart contracts on the Concordium blockchain. This web app supports the following two flows with the browser wallet (or wallet connect):
   - Compute the file hash of a selected file => register its file hash in the smart contract
   - Compute the file hash of a selected file => retrieve the time-stamp and witness (sender_account) that registered the file hash
+
+- [rcuk-seedless-restore](./rcuk-seedless-restore/) demonstrates a retained-factor seedless wallet restore reference using nested AES-256-GCM wrapping (`K -> U -> T`), an independent trustee, and a compare-and-set on-chain policy epoch commitment.
