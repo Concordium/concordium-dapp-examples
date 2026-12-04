@@ -45,3 +45,5 @@ The following examples are available.
 - [eSealing](./eSealing/) demonstrates an example of how to integrate with smart contracts on the Concordium blockchain. This web app supports the following two flows with the browser wallet (or wallet connect):
   - Compute the file hash of a selected file => register its file hash in the smart contract
   - Compute the file hash of a selected file => retrieve the time-stamp and witness (sender_account) that registered the file hash
+
+- [external-wallet-web3id](./external-wallet-web3id/) demonstrates issuing a derived ZKP-enabled Concordium Web3 ID credential (with CIS-4 status/revocation) from verified EUDI PID or Google Wallet mDL evidence and verifying predicates through an independent verifier.
